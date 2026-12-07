@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brayk · Privacy Policy</title>
+<meta name="description" content="How Brayk handles your data: what's on your screen never leaves your phone.">
+<style>
+  :root { --bg: #120d1f; --card: #1c1530; --text: #ece8f6; --muted: #b3aac8; --violet: #8b5cf6; --line: #2e2547; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 40px 20px 64px; }
+  h1 { font-size: 2rem; margin: 0 0 4px; }
+  h2 { font-size: 1.25rem; margin: 36px 0 8px; }
+  h3 { font-size: 1.05rem; margin: 20px 0 4px; }
+  p, li { color: var(--text); }
+  .muted { color: var(--muted); }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 18px 22px; margin: 24px 0; }
+  .card li { margin: 4px 0; }
+  a { color: #b89bff; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 0.95rem; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 8px; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: 600; }
+  footer { margin-top: 48px; color: var(--muted); font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Brayk Privacy Policy</h1>
+  <p class="muted">Last updated: 7 December 2026</p>
+
+  <p>Brayk is an Android app that helps you watch fewer Instagram Reels and YouTube Shorts: it counts
+  them, and stops them once you reach the daily target you set. It's made by Qelvix Labs ("we").
+  This page explains what Brayk does with your data, in plain words.</p>
+
+  <div class="card">
+    <strong>The short version</strong>
+    <ul>
+      <li>What's on your screen never leaves your phone. Brayk looks at it only to recognise reels, and doesn't store it.</li>
+      <li>Your reel counts, targets and streak are stored only on your phone.</li>
+      <li>Brayk sends anonymous app statistics and crash reports, to fix problems. You can turn them off in <em>Settings → Privacy</em>.</li>
+      <li>No accounts, no ads, no advertising ID. We never sell your data.</li>
+    </ul>
+  </div>
+
+  <h2>1. The Accessibility service</h2>
+  <p>To count and stop reels, Brayk uses Android's Accessibility service, which you switch on yourself
+  after Brayk explains it. With it, Brayk:</p>
+  <ul>
+    <li>sees which app is open, to know when you're in Instagram or YouTube;</li>
+    <li>reads what's on screen inside Instagram and YouTube only, to recognise a reel, count it, and tell reels from your feed apart from reels a friend sent you;</li>
+    <li>shows its own screens on top (warnings, a short pause, the daily limit) and can press Back to close a reel.</li>
+  </ul>
+  <p>This happens on your phone, as you use those apps. Brayk doesn't read other apps, what you type, your
+  passwords or your messages. It doesn't save or send what was on screen: no captions, usernames, videos or
+  messages. It keeps only the counts described below.</p>
+
+  <h2>2. Data stored only on your phone</h2>
+  <ul>
+    <li><strong>Each counted reel:</strong> the app (Instagram or YouTube), where it came from (your feed, a friend, or a link), when it started, and how long it played.</li>
+    <li><strong>Your daily targets</strong> and the day each one started, your streak and streak freezes.</li>
+    <li><strong>Your settings</strong>, and today's unlocks and extra time.</li>
+    <li><strong>When Brayk was on or off</strong>, so a time it was switched off doesn't unfairly break your streak.</li>
+    <li><strong>Screen time of Instagram and YouTube</strong>, only if you allow Usage Access (optional): total minutes per day, used for your weekly summary and the streak check.</li>
+  </ul>
+  <p>This data stays in Brayk's private storage on your phone. It isn't uploaded or backed up to any server.
+  The weekly report image is created on your phone and shared only if you choose to share it.</p>
+
+  <h2>3. Data sent from your phone</h2>
+  <p>Brayk uses Google's Firebase services for the following. Google processes this data for us, as a
+  service provider.</p>
+  <table>
+    <tr><th>What</th><th>Why</th><th>What's included</th></tr>
+    <tr>
+      <td>Crash reports<br><span class="muted">(Firebase Crashlytics)</span></td>
+      <td>To find and fix crashes.</td>
+      <td>Where in Brayk's code the crash happened, the app version, phone model, Android version, the time, and a random installation ID.</td>
+    </tr>
+    <tr>
+      <td>Anonymous app statistics<br><span class="muted">(Google Analytics for Firebase)</span></td>
+      <td>To see how Brayk is used and where it can be better (for example, how many people finish the setup).</td>
+      <td>App events, such as a setup step reached, a target set (the number), the daily limit shown, a puzzle solved, a report shared or a streak milestone; whether background running, notifications and Usage Access are allowed; and standard details such as app version, phone model, Android version, language, approximate country, and a random app-instance ID. No advertising ID, no Android ID, no ad personalisation.</td>
+    </tr>
+    <tr>
+      <td>App settings<br><span class="muted">(Firebase Remote Config)</span></td>
+      <td>To update how Brayk recognises reels when Instagram or YouTube change their apps, without waiting for an app update.</td>
+      <td>Brayk downloads settings. To deliver them, Firebase receives a random installation ID and basic app and phone details.</td>
+    </tr>
+  </table>
+  <p>None of this includes what was on your screen, which reels you watched, or anything from Instagram or YouTube.
+  Data is sent encrypted (HTTPS).</p>
+  <p><strong>Turning it off:</strong> <em>Settings → Privacy → Share anonymous stats</em> stops app statistics and
+  crash reports. App settings are still downloaded, as Brayk needs them to keep recognising reels.</p>
+  <p><strong>How long it's kept:</strong> crash reports for up to 90 days, app statistics for up to 14 months.
+  Google's handling of this data is described in
+  <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a> and the
+  <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+  <h2>4. Notifications</h2>
+  <p>Brayk's notifications (for example, if Brayk gets switched off, or your Monday report) are created on your
+  phone. No notification service or server is involved.</p>
+
+  <h2>5. Sharing and selling</h2>
+  <p>We don't sell your data, and we don't share it with anyone except Google as our service provider for the
+  Firebase services above. Brayk shows no ads.</p>
+
+  <h2>6. Your choices and deleting your data</h2>
+  <ul>
+    <li>Turn off app statistics and crash reports in <em>Settings → Privacy</em>.</li>
+    <li>Switch off the Accessibility service or Usage Access at any time in your phone's settings.</li>
+    <li>Delete everything stored on your phone by uninstalling Brayk, or with your phone's <em>Settings → Apps → Brayk → Storage → Clear storage</em>.</li>
+  </ul>
+  <p>Brayk has no accounts, so the statistics we receive aren't linked to your name or email, and we can't look
+  them up by person. Uninstalling Brayk ends them: a new install gets new random IDs. For any question or
+  request about your data, write to us at the address below. Depending on where you live, you may have the
+  right to ask for access to, correction of, or deletion of your data.</p>
+
+  <h2>7. Children</h2>
+  <p>Brayk is not meant for children under 13, and we don't knowingly collect data from them.</p>
+
+  <h2>8. Changes to this policy</h2>
+  <p>If this policy changes, we'll update this page and the date at the top.</p>
+
+  <h2>9. Contact</h2>
+  <p>Qelvix Labs · <a href="mailto:qelvix.labs@gmail.com">qelvix.labs@gmail.com</a></p>
+
+  <footer>Brayk · Privacy Policy</footer>
+</main>
+</body>
+</html>
