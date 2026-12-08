@@ -5,26 +5,41 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Brayk · Privacy Policy</title>
 <meta name="description" content="How Brayk handles your data: what's on your screen never leaves your phone.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <style>
-  :root { --bg: #120d1f; --card: #1c1530; --text: #ece8f6; --muted: #b3aac8; --violet: #8b5cf6; --line: #2e2547; }
+  @font-face { font-family: "Nunito"; src: url("fonts/nunito.woff2") format("woff2"); font-weight: 200 1000; font-display: swap; }
+  :root { --bg: #050309; --card: #120e1d; --text: #efedf7; --muted: #a9a3c2; --violet: #8b5cf6; --line: rgba(255, 255, 255, .09); }
   * { box-sizing: border-box; }
-  body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
-  main { max-width: 760px; margin: 0 auto; padding: 40px 20px 64px; }
-  h1 { font-size: 2rem; margin: 0 0 4px; }
-  h2 { font-size: 1.25rem; margin: 36px 0 8px; }
+  body { margin: 0; background: radial-gradient(70% 380px at 50% 0, #26164f, transparent 100%) no-repeat, var(--bg); color: var(--text);
+         font: 500 17px/1.65 "Nunito", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; -webkit-font-smoothing: antialiased; }
+  .top { max-width: 820px; margin: 0 auto; padding: 18px 20px; display: flex; align-items: center; justify-content: space-between; }
+  .brand { display: inline-flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; font-weight: 900; font-size: 1.35rem; letter-spacing: -.02em; }
+  .brand img { width: 36px; height: 36px; border-radius: 10px; }
+  .home { color: var(--muted); font-weight: 800; text-decoration: none; font-size: .95rem; }
+  .home:hover { color: var(--text); }
+  main { max-width: 820px; margin: 0 auto; padding: 24px 20px 64px; }
+  h1 { font-size: clamp(2rem, 5vw, 2.8rem); font-weight: 900; letter-spacing: -.02em; line-height: 1.1; margin: 0 0 8px; }
+  h2 { font-size: 1.35rem; font-weight: 900; margin: 40px 0 8px; }
   h3 { font-size: 1.05rem; margin: 20px 0 4px; }
   p, li { color: var(--text); }
   .muted { color: var(--muted); }
-  .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 18px 22px; margin: 24px 0; }
-  .card li { margin: 4px 0; }
-  a { color: #b89bff; }
-  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 0.95rem; }
-  th, td { text-align: left; vertical-align: top; padding: 10px 8px; border-bottom: 1px solid var(--line); }
-  th { color: var(--muted); font-weight: 600; }
-  footer { margin-top: 48px; color: var(--muted); font-size: 0.9rem; }
+  .card { background: linear-gradient(135deg, rgba(139, 92, 246, .16), transparent 60%), var(--card); border-radius: 22px; padding: 20px 24px; margin: 28px 0;
+          box-shadow: inset 0 1px 0 rgba(255, 255, 255, .1), inset 0 0 0 1px rgba(255, 255, 255, .05); }
+  .card li { margin: 5px 0; }
+  a { color: #b9a2ff; }
+  table { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: 0.95rem; }
+  th, td { text-align: left; vertical-align: top; padding: 12px 10px; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: 800; }
+  em { font-style: normal; font-weight: 800; }
+  footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9rem; }
+  @media (max-width: 600px) { table, tbody, tr, th, td { display: block; } tr:first-child { display: none; } td { border: 0; padding: 4px 0; } tr { padding: 12px 0; border-bottom: 1px solid var(--line); } td:first-child { font-weight: 800; } }
 </style>
 </head>
 <body>
+<header class="top">
+  <a class="brand" href="./"><img src="favicon.svg" alt="">Brayk</a>
+  <a class="home" href="./">← Back to home</a>
+</header>
 <main>
   <h1>Brayk Privacy Policy</h1>
   <p class="muted">Last updated: 8 December 2026</p>
@@ -124,7 +139,7 @@
   <h2>9. Contact</h2>
   <p>Qelvix Labs · <a href="mailto:qelvix.labs@gmail.com">qelvix.labs@gmail.com</a></p>
 
-  <footer>Brayk · Privacy Policy</footer>
+  <footer>Brayk · Privacy Policy · <a href="./">Home</a></footer>
 </main>
 </body>
 </html>

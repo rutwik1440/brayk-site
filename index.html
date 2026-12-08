@@ -2,42 +2,578 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Brayk · Watch fewer reels</title>
-<meta name="description" content="Brayk is an Android app that helps you watch fewer Instagram Reels and YouTube Shorts.">
-<style>
-  :root { --bg: #120d1f; --card: #1c1530; --text: #ece8f6; --muted: #b3aac8; --violet: #8b5cf6; --line: #2e2547; }
-  * { box-sizing: border-box; }
-  body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
-         background: radial-gradient(circle at 50% 0%, #2a1d4d 0%, var(--bg) 60%); color: var(--text);
-         font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
-  main { max-width: 560px; padding: 48px 24px; text-align: center; }
-  h1 { font-size: 3rem; margin: 0; letter-spacing: -0.02em; }
-  .tag { font-size: 1.3rem; margin: 4px 0 28px; color: var(--muted); }
-  .card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 20px 24px; text-align: left; }
-  .card li { margin: 6px 0; }
-  .soon { display: inline-block; margin: 28px 0 8px; padding: 10px 22px; border-radius: 999px; background: var(--violet); color: #fff; font-weight: 600; }
-  a { color: #b89bff; }
-  footer { margin-top: 36px; color: var(--muted); font-size: 0.9rem; }
-</style>
+<meta name="description" content="Brayk is an Android app that helps you watch fewer Instagram Reels and YouTube Shorts. Pick a daily number; Brayk counts every reel on your phone and stops them when you reach it.">
+<meta name="theme-color" content="#0b0716">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Brayk">
+<meta property="og:title" content="Brayk · Watch fewer reels">
+<meta property="og:description" content="Pick how many reels a day is enough. Brayk counts them on your phone and stops them at your number. Coming soon to Android.">
+<meta property="og:url" content="https://rutwik1440.github.io/brayk-site/">
+<meta property="og:image" content="https://rutwik1440.github.io/brayk-site/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/nunito.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
-<main>
-  <h1>Brayk</h1>
-  <p class="tag">Watch fewer reels.</p>
-  <div class="card">
+
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- ============================================================ navigation -->
+<header class="nav" id="nav">
+  <div class="nav-in">
+    <a class="brand" href="#top" aria-label="Brayk, back to top">
+      <span class="brand-mark" data-robot="happy"></span>
+      <span class="brand-name">Brayk</span>
+    </a>
+    <nav class="nav-links" id="nav-links" aria-label="Main">
+      <a href="#how">How it works</a>
+      <a href="#features">Features</a>
+      <a href="#puzzles">Puzzles</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-small nav-cta" href="#join">Get early access</a>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============================================================ hero -->
+<section class="hero" id="top">
+  <div class="hero-sky" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <p class="chip-soon"><span class="dot"></span> Coming soon to Android</p>
+      <h1>Watch fewer reels.<br><span class="grad">Take back your time.</span></h1>
+      <p class="lead">Pick how many Instagram Reels and YouTube Shorts a day is enough. Brayk counts every one on your
+        phone and stops them when you reach your number. One good day at a time, you build a streak.</p>
+      <div class="hero-ctas">
+        <a class="btn" href="#join">Get early access</a>
+        <a class="btn btn-ghost" href="#how">See how it works</a>
+      </div>
+      <ul class="proof">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3Z"/><path class="tick" d="m8.5 12 2.5 2.5 4.5-5"/></svg>What's on your screen never leaves your phone</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4.5-6 8-6s7 2 8 6"/><path class="slash" d="M3 3l18 18"/></svg>No account</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path class="slash" d="M3 3l18 18"/></svg>No ads</li>
+      </ul>
+    </div>
+
+    <div class="hero-stage">
+      <div class="phone" id="hero-phone" role="img" aria-label="Brayk's Today screen: 34 reels left today out of a target of 80, an 11-day streak and 1 freeze ready.">
+        <div class="phone-screen">
+          <div class="status"><span>8:42</span><span class="cam"></span><span class="sb-icons"><i></i><i></i><i></i></span></div>
+          <div class="app-head">
+            <div><div class="app-title">Today</div><div class="app-sub">Tuesday, 8 December</div></div>
+            <span class="app-help">?</span>
+          </div>
+          <div class="ring ring-hero" id="hero-ring">
+            <div class="ring-glow"></div><div class="ring-track"></div><div class="ring-fill"></div>
+            <div class="ring-cap ring-cap-start"></div><div class="ring-cap-end"><i></i></div>
+            <span class="ring-robot" data-robot="happy"></span>
+          </div>
+          <div class="left-big"><b id="hero-left">80</b><span id="hero-left-label">reels left today</span></div>
+          <div class="streak-row">
+            <span class="flame-ic" aria-hidden="true"></span><b>11-day streak</b>
+            <span class="freeze-pill"><span class="snow" aria-hidden="true">❄</span> 1</span>
+          </div>
+          <p class="app-line" id="hero-line">Stay at or under 80 to make it 12 days.</p>
+          <div class="app-card apps">
+            <div><span class="app-dot ig"></span>Instagram<b id="hero-ig">0</b></div>
+            <div><span class="app-dot yt"></span>YouTube<b id="hero-yt">0</b></div>
+          </div>
+          <div class="tabbar"><span class="on"><i class="t-ring"></i>Today</span><span><i class="t-bars"></i>Progress</span><span><i class="t-set"></i>Settings</span></div>
+        </div>
+      </div>
+
+      <div class="float float-note" id="hero-note" aria-hidden="true">
+        <span class="note-robot" data-robot="ok"></span>
+        <div><b>Halfway: 40 of 80 reels today.</b><span class="note-bar"><i style="width:50%"></i></span></div>
+      </div>
+      <div class="float float-streak" aria-hidden="true">
+        <span class="flame-ic big"></span><div><b>11</b><span>day streak</span></div>
+      </div>
+      <div class="float float-solved" aria-hidden="true">
+        <span class="solved-tick">✓</span><div><b>Solved!</b><span>+10 minutes</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ marquee -->
+<div class="marquee" aria-label="What Brayk does">
+  <div class="marquee-track">
     <ul>
-      <li>Set how many Instagram Reels and YouTube Shorts a day is enough.</li>
-      <li>Brayk counts them, and stops them once you reach your target.</li>
-      <li>Build a streak, one good day at a time.</li>
-      <li>Private: what's on your screen never leaves your phone.</li>
+      <li>Counts Instagram Reels</li><li>Counts YouTube Shorts</li><li>Stops at your target</li><li>Mindful pause</li>
+      <li>Reel-free times</li><li>Streaks &amp; freezes</li><li>Weekly report card</li><li>Unlock puzzles</li><li>Private by design</li>
+    </ul>
+    <ul aria-hidden="true">
+      <li>Counts Instagram Reels</li><li>Counts YouTube Shorts</li><li>Stops at your target</li><li>Mindful pause</li>
+      <li>Reel-free times</li><li>Streaks &amp; freezes</li><li>Weekly report card</li><li>Unlock puzzles</li><li>Private by design</li>
     </ul>
   </div>
-  <div class="soon">Coming soon to Android</div>
-  <footer>
-    <a href="privacy.html">Privacy Policy</a> · Qelvix Labs ·
-    <a href="mailto:qelvix.labs@gmail.com">qelvix.labs@gmail.com</a>
-  </footer>
+</div>
+
+<!-- ============================================================ how it works -->
+<section class="section" id="how">
+  <div class="wrap">
+    <header class="section-head reveal">
+      <p class="kicker">How it works</p>
+      <h2>Three steps. Then it just works.</h2>
+      <p class="lead">No blocking whole apps, no willpower contests. Brayk only steps in when reels do.</p>
+    </header>
+
+    <ol class="steps">
+      <li class="step reveal">
+        <div class="step-art art-wheel" aria-hidden="true">
+          <div class="wheel"><span>60</span><span>70</span><span class="sel">80</span><span>90</span><span>100</span></div>
+          <div class="wheel-label">reels a day</div>
+        </div>
+        <span class="step-num">1</span>
+        <h3>Pick your number</h3>
+        <p>The most reels you want to watch a day. Changes start tomorrow, so the target can't be raised late in the day to save a streak.</p>
+      </li>
+      <li class="step reveal">
+        <div class="step-art art-notes" aria-hidden="true">
+          <div class="mini-note"><span data-robot="happy"></span><b>Halfway: 40 of 80 reels today.</b></div>
+          <div class="mini-note warn"><span data-robot="worried"></span><b>64 of 80 reels. 16 left today.</b></div>
+        </div>
+        <span class="step-num">2</span>
+        <h3>Scroll like normal</h3>
+        <p>Brayk counts each reel as you watch, in Instagram and YouTube. A short note pops up at halfway, at 80% and at your last reel.</p>
+      </li>
+      <li class="step reveal">
+        <div class="step-art art-limit" aria-hidden="true">
+          <div class="limit-mini">
+            <span data-robot="sleepy"></span>
+            <b>That's it for today</b>
+            <small>Stop here and your streak grows to 12 days.</small>
+            <span class="fake-btn">Close</span>
+          </div>
+        </div>
+        <span class="step-num">3</span>
+        <h3>At your target, reels stop</h3>
+        <p>Reels close until midnight. Really need more? Solve a quick puzzle for 10 more minutes.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============================================================ the robot / your day -->
+<section class="section section-day" id="day">
+  <div class="wrap day-in">
+    <div class="day-copy reveal">
+      <p class="kicker">Meet your robot</p>
+      <h2>A little robot that feels your day.</h2>
+      <p class="lead">Brayk's robot lives inside the ring on your Today screen. The ring empties as you watch, and the
+        antenna light follows along: green while the day goes well, orange near your target, red over it.</p>
+
+      <div class="slider-box">
+        <label for="day-slider">Reels watched today <b id="day-count">46</b> <span class="muted">of 80</span></label>
+        <input type="range" id="day-slider" min="0" max="90" value="46" step="1">
+        <div class="slider-ticks" aria-hidden="true"><span style="left:0">0</span><span style="left:44.44%">40</span><span style="left:71.11%">64</span><span style="left:88.89%">80</span></div>
+      </div>
+
+      <div class="day-action" id="day-action" aria-live="polite">
+        <span class="day-action-label">What Brayk does</span>
+        <p id="day-action-text">Counts quietly. A note said "Halfway: 40 of 80 reels today."</p>
+      </div>
+    </div>
+
+    <div class="day-stage reveal">
+      <div class="day-card">
+        <div class="ring ring-day" id="day-ring">
+          <div class="ring-glow"></div><div class="ring-track"></div><div class="ring-fill"></div>
+          <div class="ring-cap ring-cap-start"></div><div class="ring-cap-end"><i></i></div>
+          <span class="ring-robot" data-robot="ok"></span>
+        </div>
+        <div class="left-big"><b id="day-left">34</b><span id="day-left-label">reels left today</span></div>
+        <p class="app-line" id="day-line">Stay at or under 80 to make it 12 days.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <ul class="moods reveal" aria-label="The robot's moods">
+      <li><span data-robot="wave"></span>Hello!</li>
+      <li><span data-robot="happy"></span>Going well</li>
+      <li><span data-robot="ok"></span>On track</li>
+      <li><span data-robot="worried"></span>Near target</li>
+      <li><span data-robot="sleepy"></span>At the limit</li>
+      <li><span data-robot="sad"></span>Over</li>
+      <li><span data-robot="cheer"></span>Streak!</li>
+      <li><span data-robot="calm"></span>Breathing</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============================================================ features bento -->
+<section class="section" id="features">
+  <div class="wrap">
+    <header class="section-head reveal">
+      <p class="kicker">Features</p>
+      <h2>Made for the moment your thumb keeps going.</h2>
+      <p class="lead">Small, friendly nudges first. A firm stop when you've had enough.</p>
+    </header>
+
+    <div class="bento">
+      <!-- Mindful pause -->
+      <article class="tile t-pause reveal">
+        <div class="tile-text">
+          <p class="tile-kicker">Mindful pause</p>
+          <h3>Five seconds to change your mind.</h3>
+          <p>Before a feed of reels opens, Brayk asks if you really want this. The reel's sound goes quiet, closing is ready at once, and watching waits for the countdown.</p>
+        </div>
+        <div class="pause-demo" aria-hidden="true">
+          <div class="breath"><i></i><i></i><span data-robot="calm"></span></div>
+          <b class="breath-word" id="breath-word">Breathe in…</b>
+          <p>Reels are made to keep you scrolling. Do you want to watch them right now?</p>
+          <span class="fake-btn">Close reels</span>
+          <span class="fake-btn ghost" id="watch-anyway">Watch anyway (5)</span>
+          <small>Your 3rd pause today</small>
+        </div>
+      </article>
+
+      <!-- Streak -->
+      <article class="tile t-streak reveal">
+        <p class="tile-kicker">Streaks &amp; freezes</p>
+        <div class="streak-big"><span class="flame-ic huge" aria-hidden="true"></span><b>11</b><span>day streak</span></div>
+        <p class="next-freeze">3 good days to your next freeze</p>
+        <div class="freeze-bars" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div>
+        <div class="week-dots" aria-hidden="true">
+          <span><i>✓</i>W</span><span><i>✓</i>T</span><span><i>✓</i>F</span><span><i>✓</i>S</span><span><i>✓</i>S</span><span><i>✓</i>M</span><span class="now"><i></i>Today</span>
+        </div>
+        <p>A day counts if you stay at or under your target. Every 7 days in a row earn a freeze (keep up to 2), used by itself on a day over.</p>
+      </article>
+
+      <!-- Warnings -->
+      <article class="tile t-warn reveal">
+        <p class="tile-kicker">Gentle warnings</p>
+        <h3>You'll never be surprised.</h3>
+        <div class="warn-stack" aria-hidden="true">
+          <div class="mini-note"><span data-robot="happy"></span><b>Halfway: 40 of 80 reels today.</b><i style="--w:50%"></i></div>
+          <div class="mini-note warn"><span data-robot="worried"></span><b>64 of 80 reels. 16 left today.</b><i style="--w:80%"></i></div>
+          <div class="mini-note stop"><span data-robot="sleepy"></span><b>That's 80 of 80: your last reel for today.</b><i style="--w:100%"></i></div>
+        </div>
+        <p>Notes appear right inside Instagram and YouTube at 50%, 80% and 100% of your target.</p>
+      </article>
+
+      <!-- Weekly report -->
+      <article class="tile t-report reveal">
+        <div class="tile-text">
+          <p class="tile-kicker">Weekly report card</p>
+          <h3>Your week, as a character.</h3>
+          <p>Every Monday, Brayk sums up your week: reels, minutes, the change from last week and the time you saved, with a character to match. Share it as a picture if you like.</p>
+          <ul class="personas">
+            <li>Zen Monk</li><li>Comeback Kid</li><li>Night Owl</li><li>Marathoner</li><li>Weekend Warrior</li><li>Steady Walker</li><li>Reel Zombie</li>
+          </ul>
+        </div>
+        <div class="report-card" aria-hidden="true">
+          <div class="rc-top"><span class="rc-week">This week</span><span class="rc-down">↓ 27% vs last week</span></div>
+          <div class="rc-hero"><span data-robot="cheer"></span><div><small>You were</small><b>The Comeback Kid</b></div></div>
+          <div class="rc-grid">
+            <div><b>312</b><span>reels</span></div>
+            <div><b>1 h 50</b><span>minutes</span></div>
+            <div><b>6 / 7</b><span>days on target</span></div>
+            <div><b>2 h 10</b><span>time saved</span></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Hide reels -->
+      <article class="tile t-hide reveal">
+        <p class="tile-kicker">Hide Reels &amp; Shorts</p>
+        <div class="tabs-demo" aria-hidden="true">
+          <span class="td-ic home"></span><span class="td-ic search"></span>
+          <span class="td-cover"><span data-robot="ok"></span></span>
+          <span class="td-ic plus"></span><span class="td-ic me"></span>
+        </div>
+        <ul class="hide-rules">
+          <li><span>Reels in your feed</span><b class="no">Closed</b></li>
+          <li><span>Reels friends send you</span><b class="yes">Open until your target</b></li>
+        </ul>
+        <p>Covers the Reels and Shorts tabs, so the endless feed stays out of sight.</p>
+      </article>
+
+      <!-- Reel-free times -->
+      <article class="tile t-sched reveal">
+        <p class="tile-kicker">Reel-free times</p>
+        <ul class="sched" aria-hidden="true">
+          <li><span class="s-ic night">☾</span><div><b>Night</b><small>23:00 – 07:00 · every day</small></div><i class="sw on"></i></li>
+          <li><span class="s-ic work">▣</span><div><b>Work</b><small>09:00 – 17:00 · Mon–Fri</small></div><i class="sw on"></i></li>
+          <li><span class="s-ic study">✎</span><div><b>Study</b><small>18:00 – 20:00 · Mon–Fri</small></div><i class="sw"></i></li>
+        </ul>
+        <p>Reels closed at the times you choose, whatever the count. "It's your Night time. Reels open again at 07:00."</p>
+      </article>
+
+      <!-- Puzzles -->
+      <article class="tile t-puzzle reveal">
+        <p class="tile-kicker">Unlock puzzles</p>
+        <div class="pz-mini" aria-hidden="true">
+          <div><b>3 + 9 + 4</b><span>Flash Sums</span></div>
+          <div><b>+4 ×2 −3</b><span>Number Path</span></div>
+          <div><b>□ + 5 = 9</b><span>Cross Sums</span></div>
+          <div class="mg"><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><span>Memory Grid</span></div>
+        </div>
+        <p>Need more? One puzzle earns 10 minutes, counted only while reels are on screen. From the 4th unlock of a day, they get harder.</p>
+        <a class="tile-link" href="#puzzles">Try one now →</a>
+      </article>
+
+      <!-- 30-day chart -->
+      <article class="tile t-chart reveal">
+        <div class="chart-head">
+          <div><p class="tile-kicker">Progress</p><h3>Your last 30 days at a glance.</h3></div>
+          <div class="chart-stats"><div><b>25<small> / 29</small></b><span>days on target</span></div><div><b>63</b><span>reels a day</span></div></div>
+        </div>
+        <div class="chart" id="chart" aria-hidden="true"></div>
+        <div class="legend" aria-hidden="true"><span class="l-on">On target</span><span class="l-over">Over</span><span class="l-freeze">Freeze</span><span class="l-avg">Your average</span></div>
+      </article>
+
+      <!-- Health check -->
+      <article class="tile t-health reveal">
+        <p class="tile-kicker">Health check</p>
+        <h3>Know if Brayk gets switched off.</h3>
+        <div class="notif" aria-hidden="true">
+          <span class="notif-ic" data-robot="worried"></span>
+          <div><b>Brayk is off</b><small>Reels aren't being counted until you turn it on.</small></div>
+        </div>
+        <p>Some phones stop apps running in the background. If yours stops Brayk, you'll get a notice and a quick fix. Brayk is a very light app and uses very little battery.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ playable puzzles -->
+<section class="section section-puzzles" id="puzzles">
+  <div class="wrap pz-in">
+    <div class="pz-copy reveal">
+      <p class="kicker">Unlock puzzles</p>
+      <h2>Earn your extra minutes.</h2>
+      <p class="lead">At your target, reels stop. If you really want more, solve one quick puzzle for 10 minutes. Try two of them right here.</p>
+      <ul class="pz-list">
+        <li><b>Flash Sums</b> Numbers flash one at a time. Type the total.</li>
+        <li><b>Memory Grid</b> Some tiles light up for a moment. Tap the same ones.</li>
+        <li><b>Number Path</b> Tap a path of tiles like +4 and ×2 so the total lands on the goal.</li>
+        <li><b>Cross Sums</b> Fill the missing numbers so every line adds up.</li>
+      </ul>
+      <p class="muted small">In the app, a wrong answer never helps: you get new numbers or tiles for that round.</p>
+    </div>
+
+    <div class="game reveal" id="game">
+      <div class="game-tabs" role="tablist" aria-label="Choose a puzzle">
+        <button role="tab" aria-selected="true" aria-controls="g-memory" id="tab-memory">Memory Grid</button>
+        <button role="tab" aria-selected="false" aria-controls="g-flash" id="tab-flash" tabindex="-1">Flash Sums</button>
+      </div>
+
+      <div class="game-panel" id="g-memory" role="tabpanel" aria-labelledby="tab-memory">
+        <p class="game-status" id="mg-status" aria-live="polite">5 tiles will light up. Remember them.</p>
+        <div class="mg-grid" id="mg-grid" aria-label="Memory grid"></div>
+        <div class="game-foot"><span class="round" id="mg-round">Round 1 of 2</span><button class="btn btn-small" id="mg-start">Show me</button></div>
+      </div>
+
+      <div class="game-panel" id="g-flash" role="tabpanel" aria-labelledby="tab-flash" hidden>
+        <p class="game-status" id="fs-status" aria-live="polite">5 numbers will flash, one a second. Add them up.</p>
+        <div class="fs-screen" id="fs-screen"><span id="fs-num">?</span><div class="fs-dots" id="fs-dots"></div></div>
+        <form class="fs-form" id="fs-form" autocomplete="off">
+          <label class="sr" for="fs-input">The total</label>
+          <input id="fs-input" inputmode="numeric" pattern="[0-9]*" placeholder="The total" disabled>
+          <button class="btn btn-small" id="fs-check" type="submit" disabled>Check</button>
+        </form>
+        <div class="game-foot"><span class="round" id="fs-round">Round 1 of 3</span><button class="btn btn-small" id="fs-start" type="button">I'm ready</button></div>
+      </div>
+
+      <div class="game-win" id="game-win" hidden>
+        <span class="win-robot" data-robot="cheer"></span>
+        <b class="win-praise" id="win-praise">Sharp memory!</b>
+        <span class="win-plus">+<span id="win-min">0</span> minutes</span>
+        <small>In the app, these minutes count down only while reels are on screen.</small>
+        <button class="btn btn-small" id="win-again">Play again</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ cost calculator -->
+<section class="section" id="cost">
+  <div class="wrap">
+    <div class="cost reveal">
+      <div class="cost-copy">
+        <p class="kicker">The cost</p>
+        <h2>What do reels cost you?</h2>
+        <p class="lead">A few minutes here and there add up fast. Drag to your usual day.</p>
+        <div class="slider-box">
+          <label for="cost-slider">Time in Instagram and YouTube a day <b id="cost-min">1 h</b></label>
+          <input type="range" id="cost-slider" min="10" max="240" step="5" value="60">
+        </div>
+        <p class="muted small">Your phone already knows your real number. Allow Usage Access and Brayk shows it on the Progress screen, along with the time you save as your days get better.</p>
+      </div>
+      <div class="cost-out" aria-live="polite">
+        <div class="cost-big"><b id="cost-days">15</b><span>days a year</span></div>
+        <p class="cost-sub">Full 24-hour days, every year.</p>
+        <div class="cost-grid">
+          <div><b id="cost-week">7 h</b><span>a week</span></div>
+          <div><b id="cost-month">30 h</b><span>a month</span></div>
+          <div><b id="cost-movies">15</b><span>movies a month</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ privacy -->
+<section class="section section-privacy" id="privacy">
+  <div class="wrap">
+    <header class="section-head reveal">
+      <p class="kicker">Privacy</p>
+      <h2>What's on your screen never leaves your phone.</h2>
+      <p class="lead">Brayk uses Android's Accessibility service to recognise reels, and reads the screen only inside
+        Instagram and YouTube. It keeps the count, never the content.</p>
+    </header>
+
+    <div class="priv-grid">
+      <article class="priv reveal">
+        <span class="priv-ic phone-ic" aria-hidden="true"></span>
+        <h3>Stays on your phone</h3>
+        <ul>
+          <li>Each counted reel: the app, where it came from, when and for how long</li>
+          <li>Your targets, streak and settings</li>
+          <li>Your weekly report, shared only if you choose</li>
+        </ul>
+      </article>
+      <article class="priv reveal">
+        <span class="priv-ic eye-ic" aria-hidden="true"></span>
+        <h3>Never saved or sent</h3>
+        <ul>
+          <li>Captions, usernames and videos</li>
+          <li>Your messages and what you type</li>
+          <li>Your passwords</li>
+          <li>Anything from other apps: Brayk doesn't read them</li>
+        </ul>
+      </article>
+      <article class="priv reveal">
+        <span class="priv-ic chart-ic" aria-hidden="true"></span>
+        <h3>Sent, to fix problems</h3>
+        <ul>
+          <li>Anonymous app statistics and crash reports</li>
+          <li>No advertising ID, no ad personalisation</li>
+          <li>Turn them off in <em>Settings → More → Share anonymous stats</em></li>
+        </ul>
+      </article>
+    </div>
+
+    <div class="priv-foot reveal">
+      <ul class="pills"><li>No account</li><li>No ads</li><li>Your data is never sold</li></ul>
+      <a class="text-link" href="privacy.html">Read the full privacy policy →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ FAQ -->
+<section class="section" id="faq">
+  <div class="wrap narrow">
+    <header class="section-head reveal">
+      <p class="kicker">FAQ</p>
+      <h2>Questions, answered.</h2>
+    </header>
+
+    <div class="faq reveal">
+      <details>
+        <summary>Why does Brayk need the Accessibility service?</summary>
+        <p>It's the only way Android lets one app see that a reel is playing inside another app. Brayk uses it to
+          recognise reels in Instagram and YouTube, count them, show its notes on top and close a reel at your
+          target. You switch it on yourself, after Brayk explains it.</p>
+      </details>
+      <details>
+        <summary>Can Brayk read my messages or passwords?</summary>
+        <p>No. Brayk only reads what's on screen inside Instagram and YouTube, only to recognise reels, and it
+          doesn't save or send any of it. It keeps the count: which app, when, and for how long.</p>
+      </details>
+      <details>
+        <summary>Can I still watch a reel a friend sends me?</summary>
+        <p>Yes. Reels from friends and links still open (and count) until you reach your target, even with
+          "Hide Reels &amp; Shorts" on. Once you're at your target, all reels stop until midnight.</p>
+      </details>
+      <details>
+        <summary>What if I really need a few more?</summary>
+        <p>Solve one quick puzzle and you get 10 more minutes, counted only while reels are on screen. There's no
+          daily limit, but from the 4th unlock of a day the puzzles get harder. Reels in the extra time still
+          count, so a streak freeze may be needed to keep your streak.</p>
+      </details>
+      <details>
+        <summary>Why can't I raise my target in the evening?</summary>
+        <p>A new target starts tomorrow. That way it can't be raised late in the day just to save a streak, and
+          your streak keeps meaning something.</p>
+      </details>
+      <details>
+        <summary>Will it drain my battery?</summary>
+        <p>Brayk is a very light app and uses very little battery. It needs to keep running in the background to
+          count, and it tells you if your phone ever stops it.</p>
+      </details>
+      <details>
+        <summary>What happens if Brayk is switched off?</summary>
+        <p>If your phone stops Brayk, that day doesn't count either way. If you switch it off yourself and then
+          watch reels, the day counts as over your target. Days you don't open Instagram or YouTube don't change
+          anything.</p>
+      </details>
+      <details>
+        <summary>Is there an iPhone version?</summary>
+        <p>Not for now. iPhones don't let one app see reels inside another app, so Brayk is made for Android. It
+          works on Android 8 and newer.</p>
+      </details>
+      <details>
+        <summary>How much does it cost?</summary>
+        <p>Brayk is free right now, with no ads and no account to make.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ join -->
+<section class="section" id="join">
+  <div class="wrap">
+    <div class="join reveal">
+      <div class="join-sky" aria-hidden="true"></div>
+      <span class="join-robot" data-robot="wave"></span>
+      <h2>Be one of the first.</h2>
+      <p class="lead">Brayk is being tested now, before it comes to Android for everyone. Want to try it early?
+        Send us a note and we'll invite you.</p>
+      <a class="btn btn-big" href="mailto:qelvix.labs@gmail.com?subject=I'd%20like%20to%20test%20Brayk&amp;body=Hi!%20I'd%20like%20to%20try%20Brayk%20early.%0A%0AMy%20phone%3A%20">Email us to join the test</a>
+      <p class="muted small">Android 8 or newer · qelvix.labs@gmail.com</p>
+    </div>
+  </div>
+</section>
+
 </main>
+
+<!-- ============================================================ footer -->
+<footer class="footer">
+  <div class="wrap footer-in">
+    <div class="footer-brand">
+      <a class="brand" href="#top"><span class="brand-mark" data-robot="happy"></span><span class="brand-name">Brayk</span></a>
+      <p>Watch fewer reels.</p>
+    </div>
+    <nav class="footer-links" aria-label="Footer">
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="mailto:qelvix.labs@gmail.com">Contact</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <p class="footer-legal">© 2026 Qelvix Labs. Instagram and YouTube are trademarks of their owners; Brayk isn't
+      affiliated with or endorsed by them.</p>
+  </div>
+</footer>
+
+<canvas class="confetti" id="confetti" aria-hidden="true"></canvas>
+
+<script src="assets/robot.js"></script>
+<script src="assets/site.js"></script>
 </body>
 </html>
