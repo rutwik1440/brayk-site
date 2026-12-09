@@ -131,6 +131,8 @@ button { font: inherit; color: inherit; }
 
 .hero-in { position: relative; z-index: 1; display: grid; grid-template-columns: 1.25fr .75fr; gap: 40px; align-items: center; }
 .hero h1 { margin: 18px 0 22px; font-size: clamp(2.5rem, 4.8vw, 4.1rem); text-wrap: balance; }
+/* Each sentence on its own line(s), balanced on its own: on a phone "Break the / doomscroll. / Take back / your time." */
+.hero h1 .line { display: block; }
 .hero .lead { max-width: 560px; }
 .chip-soon {
   display: inline-flex; align-items: center; gap: 10px; padding: 8px 16px 8px 12px; border-radius: 999px;
